@@ -47,6 +47,7 @@ A low-cost plant monitor built with an ESP32 and an ESP32-CAM. It measures air t
 - `esp32_phytor.ino`: main controller sketch
 - `esp32_cam_phytor.ino`: camera sketch
 - `Phytor.3mf`,`water tank demo vesion.3mf`: enclosure models
+- `phytor-dashboard`: web page
 
 ## Safety
 The pump runs from the battery supply through the relay. The ESP32 pins only switch the relay and never drive the motor directly. Keep water away from the electronics.
