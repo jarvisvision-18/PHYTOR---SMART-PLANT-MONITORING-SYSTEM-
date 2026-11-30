@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PHYTOR – Smart Plant Care</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns@3.0.0/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
+<style>
+:root{--tilebg:#ffffff;--bg:#ffffff;--card:#ffffff;--tile:#eef9f1;--ink:#1d2b22;--mute:#5d6f63;--acc:#3fa564;--warn:#c0392b;--line:#cfe8d6;--bar:#d6f0de;--okbg:#eaf7ee;--badbg:#fdecea}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,"Segoe UI",Arial,sans-serif}
+#bar{flex-wrap:wrap;position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:3px 14px;background:var(--bar);color:var(--ink);border-radius:0 0 12px 12px;font-size:.85rem;border-bottom:1px solid var(--line)}
+#brand{display:flex;align-items:center;gap:6px;font-weight:800;letter-spacing:.2em;font-size:1.05rem;color:#1b6b3a}
+.logo{height:1.5em;width:auto;min-height:0;border-radius:0;flex-shrink:0;background:none}
+nav{display:flex;gap:6px}
+nav button{background:transparent;border:1px solid transparent;color:var(--ink);padding:2px 10px;margin:0;border-radius:8px;font-weight:600}
+nav button.on{background:rgba(63,165,100,.2);border-color:rgba(63,165,100,.45);color:#14532d}
+#batt{display:flex;align-items:center;gap:6px}
+main{max-width:1100px;margin:16px auto;padding:0 14px}
+.section{display:none}.section.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px}
+h2{font-size:1.05rem;margin:0 0 10px}
+img{width:100%;border-radius:8px;background:var(--line);min-height:160px;display:block}
+button{font:inherit;padding:8px 13px;border-radius:8px;border:1px solid var(--acc);background:transparent;color:var(--ink);cursor:pointer;margin:0 6px 6px 0}
+button.on{background:var(--acc);color:#fff}button:disabled{opacity:.4;cursor:not-allowed}.stop{border-color:var(--warn)}
+input,select{font:inherit;padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=checkbox]{width:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.tile{background:var(--tile);border:1px solid var(--line);border-radius:12px;padding:12px}.tile b{display:block;font-size:1.5rem;font-weight:600}.tile span{color:var(--mute);font-size:.82rem}.tile.bad{border-color:var(--warn);background:var(--badbg)}.tile.bad b{color:var(--warn)}
+.r{display:grid;grid-template-columns:1.3fr 1fr 1.1fr auto;gap:6px;align-items:center;padding:7px 10px;border-radius:8px;margin:6px 0;border-left:4px solid var(--acc);background:var(--okbg)}
+.r.bad{border-left-color:var(--warn);background:var(--badbg)}.r .ref{color:var(--mute);font-size:.85rem}.r .tag{font-weight:700;color:var(--acc)}.r.bad .tag{color:var(--warn)}
+.r .s{grid-column:1/-1;font-size:.88rem;color:var(--warn)}
+.mute{color:var(--mute)}.bad{color:var(--warn)}.ok{color:var(--acc)}
+.led{display:inline-block;width:16px;height:16px;border-radius:50%;background:#888;vertical-align:middle;margin-right:8px}
+.led.red{background:#e53935;box-shadow:0 0 10px #e53935}.led.green{background:#2ecc71;box-shadow:0 0 10px #2ecc71}
+.warnbox{background:var(--badbg);color:var(--warn);padding:8px 10px;border-radius:8px;margin:8px 0;font-size:.9rem}
+.pump{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.sched-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.days{display:flex;flex-wrap:wrap;gap:6px}
+.days label{font-size:.85rem;display:flex;align-items:center;gap:4px}
+.insight{padding:10px;border-radius:8px;margin:6px 0;border-left:4px solid var(--acc);background:var(--okbg)}
+.insight.warn{border-left-color:var(--warn);background:var(--badbg)}
+.home-layout{display:grid;grid-template-columns:1.1fr 1fr;gap:14px}
+@media(max-width:860px){.home-layout{grid-template-columns:1fr}}
+#home-tiles{background:var(--tilebg);padding:12px;border-radius:16px}
+</style>
+</head>
+<body>
+<header id="bar">
+  <div id="brand">
+    <img class="logo" alt="PHYTOR" src="data:image/png;base64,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">
+    PHYTOR
+  </div>
+  <nav>
+    <button id="nav-home" class="on">Home</button>
+    <button id="nav-irr">Irrigation</button>
+    <button id="nav-hist">History</button>
+  </nav>
+  <div id="clock"><b id="clockt">--:--</b> <small id="clockd"></small></div>
+  <div id="batt"><span id="conn">Connecting…</span><svg width="32" height="15" viewBox="0 0 38 18"><rect x="1" y="2" width="31" height="14" rx="3" fill="none" stroke="#1d4d2f" stroke-width="2"/><rect x="33" y="6" width="3" height="6" rx="1" fill="#1d4d2f"/><rect id="bfill" x="3.5" y="4.5" width="0" height="9" rx="1.5" fill="#999"/></svg><span id="bp">–</span></div>
+</header>
+<div id="err" class="warnbox" hidden style="max-width:1072px;margin:10px auto"></div>
+<button id="notif-btn" style="position:fixed;bottom:16px;right:16px;z-index:20" class="on">Enable alerts</button>
+
+<!-- HOME -->
+<div id="sec-home" class="section on">
+  <main>
+    <div class="grid" id="home-tiles" style="margin-bottom:14px"></div>
+    <div class="home-layout">
+      <div class="card">
+        <h2>Leaf Photo & Analysis</h2>
+        <img id="img" alt="Latest leaf photo">
+        <small id="its">No photo yet</small>
+        <p><button id="cap" class="on">Capture all readings</button><button id="ana">Analyze again</button></p>
+        <div id="ares"><small>Analysis appears here.</small></div>
+        <canvas id="cv" hidden></canvas>
+      </div>
+      <div>
+        <div class="card">
+          <h2>Mode</h2>
+          <button id="cm1">Single</button><button id="cm2">Continuous</button>
+          <p class="mute" id="mnote"></p>
+          <div id="cwarn" class="warnbox" hidden>Continuous mode keeps everything running. Power the circuit from the FTDI/USB adapter and keep SW1 on, so the battery runs only the pump.</div>
+          <p><i id="led" class="led"></i><span id="ledtxt"></span> <label><input type="checkbox" id="ledoff"> LED off</label></p>
+          <div id="ledmsg" class="warnbox" hidden>Red LED >1 min. Turn off to save battery.</div>
+        </div>
+        <div class="card">
+          <h2>Plant & Readings vs Reference</h2>
+          <div style="display:flex;gap:8px"><input id="plant" list="pl" placeholder="Choose or type plant"><button id="gear">⚙</button></div>
+          <datalist id="pl"></datalist>
+          <p class="mute" id="pnote">Choose a plant for comparison.</p>
+          <div id="rows"></div>
+          <p id="hs" class="mute"></p>
+        </div>
+        <div class="card" id="settings" hidden>
+          <h2>Add / Edit Plant</h2>
+          <input id="sname" placeholder="Plant name">
+          <div id="pf" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px"></div>
+          <p><button id="save" class="on">Save</button><button id="close">Close</button></p>
+        </div>
+      </div>
+    </div>
+    <div class="card" id="insights-box">
+      <h2>Plant Health Insights & Advice</h2>
+      <div id="insights"></div>
+    </div>
+    <!-- Advanced settings at bottom of Home -->
+    <div class="card">
+      <h2>Advanced Settings (Continuous mode intervals)</h2>
+      <p class="mute">These control how often the ESP32 sends sensor readings and how often it captures a photo in continuous mode. Saved to Firebase so the device can read them.</p>
+      <div class="sched-grid">
+        <div><label class="mute">Sensor reading interval (seconds)</label><input type="number" id="int-sensors" min="2" max="300" value="5"></div>
+        <div><label class="mute">Photo capture interval (seconds)</label><input type="number" id="int-photo" min="30" max="3600" value="300"></div>
+      </div>
+      <button id="int-save" class="on">Save intervals</button>
+      <p id="int-status" class="mute"></p>
+    </div>
+  </main>
+</div>
+
+<!-- IRRIGATION -->
+<div id="sec-irr" class="section">
+  <main>
+    <div class="card pump">
+      <div><h2 style="margin:0">Pump Control</h2><small>Target moisture: <b id="tgt">–</b>%</small></div>
+      <div><button id="auto">Auto</button><button id="man">Manual</button> <button id="start">Start</button><button id="stop" class="stop">Stop</button></div>
+      <p id="pumpst" class="mute" style="margin:0;flex:1"></p>
+    </div>
+    <div class="card">
+      <h2>Schedule-based Watering</h2>
+      <label><input type="checkbox" id="sched-en"> Enable daily schedule</label>
+      <div class="sched-grid" style="margin-top:10px">
+        <div><label class="mute">Time</label><input type="time" id="sched-time" value="07:00"></div>
+        <div><label class="mute">Duration (min)</label><input type="number" id="sched-dur" min="1" max="30" value="5"></div>
+      </div>
+      <p class="mute">Days</p>
+      <div class="days" id="sched-days"></div>
+      <p><label class="mute">Season</label><br>
+        <select id="sched-season"><option value="normal">Normal</option><option value="summer">Summer (longer)</option><option value="winter">Winter (shorter)</option></select></p>
+      <button id="sched-save" class="on">Save schedule</button>
+      <p id="sched-status" class="mute"></p>
+    </div>
+    <div class="card">
+      <h2>Weather-aware Skip</h2>
+      <p class="mute">City only (API key is hardcoded in the HTML). Website checks forecast and writes skip flag for the ESP32.</p>
+      <div><label class="mute">City</label><input id="wx-city" placeholder="Mumbai" style="width:100%;max-width:280px"></div>
+      <p><label><input type="checkbox" id="wx-en"> Skip if rain ≥ </label> <input type="number" id="wx-mm" value="2" style="width:60px" min="0"> mm next 24 h</p>
+      <button id="wx-save" class="on">Save & check now</button>
+      <p id="wx-status" class="mute"></p>
+    </div>
+    <div class="card">
+      <h2>Water Used</h2>
+      <p class="mute">Estimated from pump run time (flow rate 80–120 L/h). Filter history below.</p>
+      <div class="sched-grid">
+        <div><label class="mute">From</label><input type="datetime-local" id="wu-from"></div>
+        <div><label class="mute">To</label><input type="datetime-local" id="wu-to"></div>
+      </div>
+      <p><label class="mute">Flow rate (L/h)</label> <input type="number" id="flow" value="100" min="80" max="120" style="width:80px"></p>
+      <button id="wu-calc" class="on">Calculate</button>
+      <p id="wu-result" style="font-size:1.2rem;font-weight:600">–</p>
+    </div>
+  </main>
+</div>
+
+<!-- HISTORY -->
+<div id="sec-hist" class="section">
+  <main>
+    <div class="card">
+      <h2>Historical Graphs (zoomable)</h2>
+      <div class="pump"><select id="hsel"></select><button id="hrefresh">Refresh</button><button id="hcsv" class="on">CSV</button><button id="hclear" class="stop">Clear</button><small id="hcount"></small></div>
+      <canvas id="hchart" style="width:100%;height:280px;margin-top:10px"></canvas>
+      <small class="mute">Scroll or pinch to zoom, drag to pan, double-click to reset.</small>
+    </div>
+    <div class="card">
+      <h2>Recent Records</h2>
+      <div style="overflow-x:auto"><table id="htab" style="width:100%;border-collapse:collapse;font-size:.85rem"></table></div>
+    </div>
+  </main>
+</div>
+
+<script>
+// ====== PASTE YOUR OPENWEATHERMAP API KEY HERE ======
+const OWM_KEY = "YOUR_API_KEY_HERE";   // replace with your key from openweathermap.org
+// ====================================================
+
+const BASE = "https://group-32-dcecf-default-rtdb.firebaseio.com/benchtwin";
+const $ = id => document.getElementById(id), f = (v,n) => (v==null||isNaN(v)) ? "–" : (+v).toFixed(n);
+const mk = (tMin,tMax,hMin,hMax,moist,light,sat=.3) => ({tMin,tMax,hMin,hMax,moist,light,hueLo:70,hueHi:165,sat});
+const BUILT = {Tomato:mk(18,29,50,70,50,60), Chilli:mk(20,30,50,70,40,60), Tulsi:mk(20,32,40,70,40,60), Mint:mk(15,27,50,70,55,40),
+  Spinach:mk(10,24,50,70,55,45), Rose:mk(15,28,40,60,45,65), Hibiscus:mk(18,32,50,70,45,65), "Aloe vera":mk(15,32,30,50,20,60,.12),
+  "Money plant":mk(18,30,40,70,40,30), Okra:mk(22,35,50,75,45,70)};
+const FL = [["tMin","Temp min °C"],["tMax","Temp max °C"],["hMin","Hum min %"],["hMax","Hum max %"],["moist","Moisture target %"],
+  ["light","Min light %"],["hueLo","Hue from"],["hueHi","Hue to"],["sat","Min sat"]];
+let CP = {}, S = null, src = null, A = null, ctl = {mode:"auto",cmode:"single"}, plant = "", lastImg = 0, statTs = 0, statSeen = 0, issues = 0, tick = 0, sched = {}, wx = {}, H = [], chart;
+const plants = () => Object.assign({}, BUILT, CP), cur = () => plants()[plant] || mk(18,30,40,70,40,50);
+const g = async p => { const r = await fetch(BASE+p+".json",{cache:"no-store"}); if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); };
+const showErr = t => { $("err").textContent = t; $("err").hidden = !t; };
+const patch = async (p,o) => { try{ const r = await fetch(BASE+p+".json",{method:"PATCH",body:JSON.stringify(o)}); if(!r.ok) throw new Error("HTTP "+r.status); }catch(e){ showErr("DB write failed: "+e.message); } };
+
+setInterval(()=>{ const n=new Date(); $("clockt").textContent=n.toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"}); $("clockd").textContent=n.toLocaleDateString([],{weekday:"short",day:"numeric",month:"short"}); },1000);
+// Nav
+function show(sec){ ["home","irr","hist"].forEach(s=>{ $("sec-"+s).classList.toggle("on",s===sec); $("nav-"+s).classList.toggle("on",s===sec); }); if(sec==="hist" && chart) chart.resize(); }
+$("nav-home").onclick=()=>show("home"); $("nav-irr").onclick=()=>show("irr"); $("nav-hist").onclick=()=>show("hist");
+
+// Notifications
+if ("Notification" in window) {
+  $("notif-btn").onclick = async () => {
+    const p = await Notification.requestPermission();
+    $("notif-btn").textContent = p==="granted" ? "Alerts on" : "Alerts blocked";
+    $("notif-btn").disabled = p!=="default";
+  };
+} else $("notif-btn").hidden = true;
+function notify(title, body){
+  if(!("Notification" in window)) return;
+  window._n = window._n||{}; const k = title+body, now = Date.now(); if(window._n[k] && now-window._n[k] < 1800000) return; window._n[k] = now;
+  if (Notification.permission === "granted") new Notification(title, {body, icon:"data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 4C10 10 6 16 6 22a10 10 0 0020 0c0-6-4-12-10-18z' fill='%235fc183'/></svg>"});
+}
+
+// Schedule / weather
+const DAYS = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+$("sched-days").innerHTML = DAYS.map(d=>`<label><input type="checkbox" id="d-${d}"> ${d}</label>`).join("");
+async function loadExtras(){
+  try{
+    const [s,w,ctrl] = await Promise.all([g("/schedule"), g("/weather"), g("/control")]);
+    sched = s||{}; wx = w||{};
+    $("sched-en").checked = !!sched.enabled;
+    if(sched.time) $("sched-time").value = sched.time;
+    if(sched.duration) $("sched-dur").value = sched.baseDuration||sched.duration;
+    if(sched.season) $("sched-season").value = sched.season;
+    DAYS.forEach(d=>{ const el=$("d-"+d); if(el) el.checked=(sched.days||[]).includes(d); });
+    $("wx-en").checked = !!wx.enabled;
+    if(wx.city) $("wx-city").value = wx.city;
+    if(wx.mm!=null) $("wx-mm").value = wx.mm;
+    // load intervals
+    if(ctrl){
+      if(ctrl.sensorInterval) $("int-sensors").value = ctrl.sensorInterval;
+      if(ctrl.photoInterval) $("int-photo").value = ctrl.photoInterval;
+    }
+    updateStatus();
+  }catch(e){}
+}
+function updateStatus(){
+  let t = sched.enabled ? `Schedule ${sched.time||"–"} × ${sched.duration||5} min on ${(sched.days||[]).join(", ")||"none"} (${sched.season||"normal"})` : "Schedule off";
+  if(wx.enabled) t += ` · Skip if rain ≥${wx.mm||2} mm`;
+  $("sched-status").textContent = t;
+}
+$("sched-save").onclick = () => {
+  const days = DAYS.filter(d=>$("d-"+d).checked);
+  let dur = +$("sched-dur").value;
+  if($("sched-season").value==="summer") dur = Math.round(dur*1.3);
+  if($("sched-season").value==="winter") dur = Math.round(dur*0.7);
+  sched = {enabled:$("sched-en").checked, time:$("sched-time").value, duration:dur, baseDuration:+$("sched-dur").value, days, season:$("sched-season").value};
+  patch("/schedule", sched); updateStatus();
+};
+$("wx-save").onclick = async () => {
+  wx = {enabled:$("wx-en").checked, city:$("wx-city").value.trim(), mm:+$("wx-mm").value, skip:false};
+  patch("/weather", wx);
+  if(wx.enabled && wx.city && OWM_KEY && OWM_KEY!=="YOUR_API_KEY_HERE") await checkWeather();
+  else $("wx-status").textContent = "Set OWM_KEY in the HTML source first.";
+  updateStatus();
+};
+async function checkWeather(){
+  if(!wx.enabled || !wx.city || !OWM_KEY || OWM_KEY==="YOUR_API_KEY_HERE") return;
+  try{
+    const r = await fetch(`https://api.openweathermap.org/data/2.5/forecast?q=${encodeURIComponent(wx.city)}&appid=${OWM_KEY}&units=metric`);
+    const j = await r.json();
+    if(j.cod!=="200") throw new Error(j.message||"API error");
+    let rain = 0;
+    j.list.slice(0,8).forEach(i=>{ if(i.rain) rain += i.rain["3h"]||0; });
+    const skip = rain >= (wx.mm||2);
+    wx.skip = skip; wx.lastRain = Math.round(rain*10)/10;
+    patch("/weather", {skip, lastRain:wx.lastRain, checked:Date.now()});
+    $("wx-status").textContent = `Next 24h rain ≈ ${wx.lastRain} mm → ${skip?"SKIP watering":"OK to water"}`;
+    if(skip) notify("PHYTOR weather", `Rain forecast (${wx.lastRain} mm). Irrigation will be skipped.`);
+  }catch(e){ $("wx-status").textContent = "Weather check failed: "+e.message; }
+}
+setInterval(()=>{ if(wx.enabled) checkWeather(); }, 3600000);
+
+// Intervals
+$("int-save").onclick = () => {
+  const sensorInt = Math.max(2, +$("int-sensors").value || 5);
+  const photoInt = Math.max(30, +$("int-photo").value || 300);
+  patch("/control", {sensorInterval:sensorInt, photoInterval:photoInt});
+  $("int-status").textContent = `Saved: sensors every ${sensorInt}s, photos every ${photoInt}s (ESP32 must read these).`;
+};
+
+// Water used
+$("wu-calc").onclick = () => {
+  const from = $("wu-from").value ? new Date($("wu-from").value).getTime() : 0;
+  const to = $("wu-to").value ? new Date($("wu-to").value).getTime() : Date.now();
+  const rate = (+$("flow").value || 100) / 3600;
+  const rec = H.filter(r => r.ts>=from && r.ts<=to && r.pumpSec!=null).sort((x,y)=>x.ts-y.ts);   // pumpSec is a running total on the ESP32
+  let sec = 0; for(let i=1;i<rec.length;i++){ const d = rec[i].pumpSec - rec[i-1].pumpSec; sec += d>=0 ? d : rec[i].pumpSec; }
+  $("wu-result").textContent = (sec*rate).toFixed(1) + " litres" + (rec.length<2 ? " (need at least 2 records in the range)" : "");
+};
+
+// Insights
+function updateInsights(){
+  const box = $("insights"); if(!S) { box.innerHTML="<p class='mute'>Waiting for data…</p>"; return; }
+  const p = cur(), list = [];
+  const add = (txt, warn=false) => list.push(`<div class="insight ${warn?"warn":""}">${txt}</div>`);
+  if(S.soil < p.moist-10) { add("Soil is quite dry. Auto mode should start the pump soon, or water manually.", true); notify("PHYTOR – Dry soil", "Moisture low. Check plant."); }
+  if(S.soil > p.moist+40) add("Soil very wet. Pause watering and ensure good drainage.", true);
+  if(S.temp > p.tMax+3) add("Air temperature high. Provide shade and water in the evening.", true);
+  if(S.temp < p.tMin-2) add("Too cold for this plant. Move to a warmer spot.", true);
+  if(S.hum < p.hMin-10) add("Air is dry. Mist leaves or place a water tray nearby.");
+  if(S.light < p.light*0.6) add("Light is low. Move to a brighter location.");
+  if(A && A.stress>30) add("Leaf shows elevated stress from colour analysis. Review watering and light.", true);
+  if(S.leafTemp>0 && S.leafTemp-S.temp>4) add("Leaf hotter than air – possible water stress.", true);
+  if(!list.length) add("All readings look good for the selected plant. Keep monitoring.");
+  box.innerHTML = list.join("");
+}
+
+// Core
+$("pf").innerHTML = FL.map(([k,l])=>`<div><label class="mute">${l}</label><input id="f_${k}" type="number" step="any"></div>`).join("");
+const listPlants = () => $("pl").innerHTML = Object.keys(plants()).map(k=>`<option value="${k}">`).join("");
+listPlants();
+
+function paintBatt(){
+  const cont = ctl.cmode==="continuous"; let lvl=null, txt="–";
+  if(cont){ lvl=100; txt="⚡ Powered"; }
+  else if(src){ if(src.usb){ lvl=0; txt="Off"; } else if(src.batt!=null){ lvl=src.batt; txt=lvl+"%"; } }
+  $("bfill").setAttribute("width", lvl==null?0:26*lvl/100);
+  $("bfill").setAttribute("fill", lvl==null?"#999":lvl<20?"#d64533":lvl<40?"#e0a100":"#2e9e5b");
+  $("bp").textContent = txt;
+}
+const sug = (k,s)=>({temp:{low:"Move to warmer place.",high:"Provide shade."},hum:{low:"Mist leaves.",high:"Improve airflow."},
+  soil:{low:"Water now.",high:"Check drainage."},light:{low:"More light needed."},leaf:{high:"Possible stress – check water."}})[k][s];
+function paintRows(){
+  if(!S){ $("rows").innerHTML="<p class='mute'>No data yet.</p>"; return; }
+  const p=cur(), out=[]; issues=0;
+  const add=(k,lab,v,ref,st)=>{ if(st)issues++; out.push(`<div class="r ${st?"bad":""}"><b>${lab}</b><span>${v}</span><span class="ref">${ref}</span><span class="tag">${st?(st==="low"?"Low":"High"):"OK"}</span>${st?`<div class="s">${sug(k,st)}</div>`:""}</div>`); };
+  const rng=(v,a,b)=>v<a?"low":v>b?"high":"";
+  add("temp","Air temp",f(S.temp,1)+" °C",`${p.tMin}–${p.tMax}`,rng(S.temp,p.tMin,p.tMax));
+  add("hum","Humidity",f(S.hum,0)+" %",`${p.hMin}–${p.hMax}`,rng(S.hum,p.hMin,p.hMax));
+  add("soil","Soil moisture",f(S.soil,0)+" %",`${p.moist}–${p.moist+35}`,rng(S.soil,p.moist,p.moist+35));
+  add("light","Light",f(S.light,0)+" %",`≥${p.light}`,S.light<p.light?"low":"");
+  if(S.leafTemp>0){ const d=S.leafTemp-S.temp; add("leaf","Leaf vs air",(d>=0?"+":"")+f(d,1)+" °C","≤+3",d>3?"high":""); }
+  $("rows").innerHTML=out.join("");
+  const env=Math.max(0,100-25*issues), hw=S.health||0, ov=(A&&!A.none&&A.stress!=null)? .5*hw+.3*(100-A.stress)+.2*env : .7*hw+.3*env;
+  $("hs").innerHTML=`W=${f(S.W,2)} · Health=${f(hw,0)} · Overall=<b>${Math.round(ov)}</b>`;
+  paintTiles(); updateInsights();
+}
+function paintTiles(){
+  if(!S) return;
+  const p=cur();
+  const ts = S.ts || (src&&src.ts) || 0;
+  const timeStr = ts ? new Date(ts).toLocaleString() : "–";
+  const tiles=[
+    ["temp","Air temp",f(S.temp,1)+"°C", rngBad(S.temp,p.tMin,p.tMax)],
+    ["hum","Humidity",f(S.hum,0)+"%", rngBad(S.hum,p.hMin,p.hMax)],
+    ["soil","Soil moisture",f(S.soil,0)+"%", rngBad(S.soil,p.moist,p.moist+35)],
+    ["light","Light",f(S.light,0)+"%", S.light<p.light],
+    ["leaf","Leaf temp", S.leafTemp>0?f(S.leafTemp,1)+"°C":"–", S.leafTemp>0 && S.leafTemp-S.temp>3],
+    ["motor","Pump", src?(src.motor?"On":"Off"):"–", 0],
+    ["batt","Battery", $("bp").textContent, 0],
+    ["W","Water need",f(S.W,2), 0],
+    ["hs","Health score",f(S.health,0), 0],
+    ["ov","Overall", Math.round((A&&A.stress!=null)? .5*(S.health||0)+.3*(100-A.stress)+.2*Math.max(0,100-25*issues) : .7*(S.health||0)+.3*Math.max(0,100-25*issues) ), 0],
+    ["time","Latest record", timeStr, 0]
+  ];
+  $("home-tiles").innerHTML = tiles.map(([id,lab,v,bad])=>`<div class="tile ${bad?"bad":""}"><b style="font-size:${lab==="Latest record"?"0.95rem":"1.5rem"}">${v}</b><span>${lab}</span></div>`).join("");
+}
+function rngBad(v,a,b){ return v<a || v>b; }
+const hsv=(r,g,b)=>{ r/=255;g/=255;b/=255; const M=Math.max(r,g,b),m=Math.min(r,g,b),d=M-m; let h=0;
+  if(d){ h=M==r?((g-b)/d)%6:M==g?(b-r)/d+2:(r-g)/d+4; h*=60; if(h<0)h+=360; } return [h,M?d/M:0,M]; };
+function analyze(){
+  const im=$("img"); if(!im.naturalWidth) return;
+  const w=120, h=Math.round(w*im.naturalHeight/im.naturalWidth), cv=$("cv"); cv.width=w; cv.height=h;
+  const cx=cv.getContext("2d"); cx.drawImage(im,0,0,w,h); const d=cx.getImageData(0,0,w,h).data, p=cur(); let gg=0,y=0,b=0;
+  for(let i=0;i<d.length;i+=4){ const [hh,s,v]=hsv(d[i],d[i+1],d[i+2]); if(v<.15) continue;
+    if(hh>=p.hueLo&&hh<=p.hueHi&&s>=p.sat) gg++; else if(hh>=38&&hh<p.hueLo&&s>.3&&v>.35) y++; else if(hh>=8&&hh<38&&s>.25&&v<.75) b++; }
+  const n=gg+y+b;
+  if(n<.08*w*h){ A={none:true}; $("ares").innerHTML="<b class='bad'>No leaf found.</b>"; paintRows(); return; }
+  const fg=gg/n,fy=y/n,fb=b/n, st=Math.max(0,Math.min(100,Math.round(100*(fy+1.6*fb)))), soil=S?S.soil:50, hints=[];
+  if(fy>.25) hints.push(soil>80?"Yellowing + wet soil → possible overwatering/root rot.":"Yellowing → nutrient deficiency or low light.");
+  if(fb>.12) hints.push(soil<p.moist?"Browning + dry soil → drought/scorch.":(S&&S.hum>p.hMax)?"Browning + high humidity → possible fungal issue.":(S&&S.temp>p.tMax)?"Browning + heat → heat scorch.":"Browning → tip burn or necrosis.");
+  if(fg<.5 && fy<=.25 && fb<=.12) hints.push("Paler than reference colour.");
+  if(!hints.length) hints.push("No obvious colour problem.");
+  A={stress:st,hints};
+  $("ares").innerHTML=`<p>Stress: <b class="${st<15?"ok":"bad"}">${st<15?"Low":st<35?"Moderate":"High"} (${st}/100)</b><br><small>green ${Math.round(fg*100)}% · yellow ${Math.round(fy*100)}% · brown ${Math.round(fb*100)}%</small></p><ul>${hints.map(t=>`<li>${t}</li>`).join("")}</ul><small>Colour rules give a hint only, not a medical diagnosis.</small>`;
+  paintRows(); patch("/analysis",{stress:st,hint:hints[0],ts:{".sv":"timestamp"}});
+  if(st>40) notify("PHYTOR leaf stress", hints[0]||"Elevated leaf stress detected.");
+}
+function paint(){
+  const cont=ctl.cmode==="continuous", off=!!ctl.ledOff;
+  $("cm1").classList.toggle("on",!cont); $("cm2").classList.toggle("on",cont); $("cwarn").hidden=!cont;
+  $("mnote").textContent=cont?"Continuous mode.":"Single mode – press Capture.";
+  $("led").className="led "+(off?"":(cont?"green":"red")); $("ledtxt").textContent=off?"LED off":cont?"Green":"Red";
+  $("ledoff").checked=off; $("ledmsg").hidden=!(!cont&&!off&&ctl.ledSince&&Date.now()-ctl.ledSince>60000);
+  $("auto").classList.toggle("on",ctl.mode!=="manual"); $("man").classList.toggle("on",ctl.mode==="manual");
+  $("start").disabled=$("stop").disabled=ctl.mode!=="manual"; $("tgt").textContent=cur().moist;
+  $("pumpst").textContent=(src?(src.motor?"Pump running. ":"Pump stopped. "):"")+(src&&src.usb?"Battery off/low. ":ctl.mode==="manual"?"Manual. ":"Auto mode.");
+  paintBatt(); paintRows();
+}
+async function refresh(){
+  try{
+    if(tick++%5===0){ try{ CP=(await g("/plants"))||{}; listPlants(); }catch(e){} }
+    const [d,c,st]=await Promise.all([g("/sensors"),g("/control"),g("/status")]);
+    $("conn").textContent="Connected"; showErr("");
+    S=d; ctl=Object.assign({mode:"auto",cmode:"single"},c||{});
+    const ts=Math.max(st?st.ts||0:0,d?d.ts||0:0); if(ts!==statTs){statTs=ts;statSeen=Date.now();}
+    src=(st && (!d || (st.ts||0)>=(d.ts||0)))?st:d;
+    if(ctl.plant && !plant){ plant=ctl.plant; $("plant").value=plant; }
+    paint();
+  }catch(e){ $("conn").textContent="DB error"; showErr("Cannot reach database: "+e.message); }
+  const on=statSeen&&Date.now()-statSeen<25000;
+  $("pnote").textContent=(on?"Online. ":"Offline. ")+(plant?"Comparing with "+plant+".":"Choose a plant.");
+}
+async function refreshImage(){
+  try{ const d=await g("/camera"); if(d&&d.image&&d.ts!==lastImg){ lastImg=d.ts; const im=$("img"); im.onload=analyze; im.src=d.image; $("its").textContent="Photo taken: "+new Date(d.ts).toLocaleString(); } }catch(e){}
+}
+function choose(n){
+  const k=Object.keys(plants()).find(x=>x.toLowerCase()===n.toLowerCase());
+  if(!k){ showErr("Unknown plant – add it."); $("sname").value=n; $("settings").hidden=false; return; }
+  showErr(""); plant=k; $("plant").value=k; const p=plants()[k];
+  patch("/control",{plant:k,threshold:p.moist,tMax:p.tMax,rhMin:p.hMin}); if(S) analyze();
+}
+const fillForm=p=>FL.forEach(([k])=>$("f_"+k).value=p[k]);
+fillForm(mk(18,30,40,70,40,50));
+$("plant").onchange=()=>choose($("plant").value.trim());
+$("gear").onclick=()=>$("settings").hidden=!$("settings").hidden;
+$("close").onclick=()=>$("settings").hidden=true;
+$("sname").onchange=()=>{ const k=Object.keys(plants()).find(x=>x.toLowerCase()===$("sname").value.trim().toLowerCase()); if(k) fillForm(plants()[k]); };
+$("save").onclick=()=>{ const n=$("sname").value.trim(); if(!n){showErr("Enter name");return;} const p={}; FL.forEach(([k])=>p[k]=+$("f_"+k).value); CP[n]=p; listPlants(); patch("/plants",{[n]:p}); $("settings").hidden=true; choose(n); };
+$("cm1").onclick=()=>patch("/control",{cmode:"single",ledOff:false,ledSince:Date.now()});
+$("cm2").onclick=()=>{ if(confirm("Continuous mode keeps the ESP32s and sensors running all the time. Power the circuit from the FTDI/USB adapter (keep SW1 on for the pump). Continue?")) patch("/control",{cmode:"continuous",ledOff:false,ledSince:Date.now()}); };
+$("ledoff").onchange=e=>patch("/control",{ledOff:e.target.checked,ledSince:Date.now()});
+$("cap").onclick=()=>patch("/control",{snap:Date.now()});
+$("ana").onclick=analyze;
+$("auto").onclick=()=>patch("/control",{mode:"auto"}); $("man").onclick=()=>patch("/control",{mode:"manual"});
+$("start").onclick=()=>patch("/control",{motor:true}); $("stop").onclick=()=>patch("/control",{motor:false});
+
+// History
+const HK=[["temp","Air temp °C"],["hum","Humidity %"],["soil","Soil moisture %"],["light","Light %"],["leafTemp","Leaf temp °C"],["health","Health score"],["W","Water need"]];
+$("hsel").innerHTML=HK.map(([k,l])=>`<option value="${k}">${l}</option>`).join("");
+async function loadHistory(){
+  try{
+    const r=await fetch(BASE+"/history.json?orderBy=%22%24key%22&limitToLast=500",{cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    const o=(await r.json())||{}; H=Object.keys(o).sort().map(k=>o[k]);
+    $("hcount").textContent=H.length+" records";
+    drawChart(); drawTable();
+  }catch(e){ $("hcount").textContent="History error: "+e.message; }
+}
+function drawChart(){
+  const k=$("hsel").value, pts=H.filter(r=>r[k]!=null&&r.ts).map(r=>({x:r.ts,y:+r[k]}));
+  if(chart) chart.destroy();
+  const ctx=$("hchart").getContext("2d");
+  chart=new Chart(ctx,{
+    type:"line",
+    data:{datasets:[{label:k, data:pts, borderColor:"#2f7d4f", tension:0.2, pointRadius:0}]},
+    options:{
+      responsive:true, maintainAspectRatio:false,
+      scales:{x:{type:"time", time:{unit:"hour"}, title:{display:true,text:"Time"}}, y:{beginAtZero:false}},
+      plugins:{zoom:{zoom:{wheel:{enabled:true}, pinch:{enabled:true}, mode:"x"}, pan:{enabled:true, mode:"x"}}}
+    }
+  });
+}
+function drawTable(){
+  const rows=H.slice(-10).reverse().map(r=>`<tr><td>${r.ts?new Date(r.ts).toLocaleString():""}</td><td>${r.plant||""}</td><td>${f(r.temp,1)}</td><td>${f(r.hum,0)}</td><td>${f(r.soil,0)}</td><td>${f(r.light,0)}</td><td>${f(r.leafTemp,1)}</td><td>${f(r.health,0)}</td></tr>`).join("");
+  $("htab").innerHTML="<tr><th>Time</th><th>Plant</th><th>Temp</th><th>Hum</th><th>Soil</th><th>Light</th><th>Leaf</th><th>Health</th></tr>"+rows;
+}
+$("hchart").ondblclick=()=>{ if(chart) chart.resetZoom(); }; $("hsel").onchange=drawChart; $("hrefresh").onclick=loadHistory;
+$("hcsv").onclick=()=>{ const cols=["ts","plant","temp","hum","soil","light","leafTemp","W","health","batt","pumpSec","motor"];
+  const csv=[cols.join(",")].concat(H.map(r=>cols.map(c=>c==="ts"?(r.ts?new Date(r.ts).toISOString():""):(r[c]==null?"":String(r[c]).replace(/,/g," "))).join(","))).join("\n");
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"})); a.download="phytor-history.csv"; a.click(); };
+$("hclear").onclick=async()=>{ if(confirm("Clear all history?")){ await fetch(BASE+"/history.json",{method:"DELETE"}); loadHistory(); } };
+
+loadHistory(); setInterval(loadHistory,30000);
+refresh(); refreshImage(); loadExtras(); setInterval(refresh,2000); setInterval(refreshImage,8000);
+</script>
+</body>
+</html>
